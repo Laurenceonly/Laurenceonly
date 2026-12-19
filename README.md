@@ -6,7 +6,11 @@
 - **GraphiScan** — An AI-assisted dysgraphia screening and management system using Convolutional Neural Networks. (My capstone project)
 - **Odyssey: Solar System Explorer** — An interactive 3D space exploration application built with Three.js and Vite.
    [🎮 Play My Game](https://odyssey-explorer-psi.vercel.app/)
-
+- **World of Leenard** — A collection of browser games built with React, TypeScript, and Three.js.
+  [🎮 Play World of Leenard](https://world-of-leenard.vercel.app/)
+- **Stardust Garden (ASCII Studio)** — An interactive ASCII flower and bouquet studio built with HTML, CSS, and JavaScript.
+  [🌸 Explore Stardust Garden](https://stardust-garden.vercel.app/)
+  
 ### Currently Working On
 
 - **Technical Staff | Cruisechef International Academy** — Supporting IT operations, social media management, and administrative dashboards, with an in-house application currently in the planning stage.
