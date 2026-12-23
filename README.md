@@ -8,8 +8,6 @@
    [🎮 Play My Game](https://odyssey-explorer-psi.vercel.app/)
 - **World of Leenard** — A collection of browser games built with React, TypeScript, and Three.js.
   [🎮 Play World of Leenard](https://world-of-leenard.vercel.app/)
-- **Stardust Garden (ASCII Studio)** — An interactive ASCII flower and bouquet studio built with HTML, CSS, and JavaScript.
-  [🌸 Explore Stardust Garden](https://stardust-garden.vercel.app/)
   
 ### Currently Working On
 
